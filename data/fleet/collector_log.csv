@@ -172,3 +172,4 @@ utc,status,detail
 2026-11-29T13:31Z,error,TimeoutError: timed out during opening handshake
 2026-11-29T21:49Z,error,TimeoutError: timed out during opening handshake
 2026-11-30T03:31Z,error,TimeoutError: timed out during opening handshake
+2026-11-30T15:41Z,error,TimeoutError: timed out during opening handshake
