@@ -101,7 +101,7 @@ SBLK,Star Fairfield,STAR FAIRFIELD,ultramax_supramax,63301,matched,636024334.0,9
 SBLK,Star Greenwich,STAR GREENWICH,ultramax_supramax,63301,unmatched,,,
 SBLK,Star Groton,STAR GROTON,ultramax_supramax,63301,unmatched,,,
 SBLK,Star Madison,STAR MADISON,ultramax_supramax,63301,matched,636025396.0,9575278.0,200.0
-SBLK,Star Mystic,STAR MYSTIC,ultramax_supramax,63301,unmatched,,,
+SBLK,Star Mystic,STAR MYSTIC,ultramax_supramax,63301,matched,636024380.0,9575204.0,199.0
 SBLK,Star Rowayton,STAR ROWAYTON,ultramax_supramax,63301,matched,636025076.0,9575216.0,199.0
 SBLK,Star Southport,STAR SOUTHPORT,ultramax_supramax,63301,matched,636025034.0,9575228.0,199.0
 SBLK,Kaley,KALEY,ultramax_supramax,63283,unmatched,,,
@@ -184,7 +184,7 @@ SB,Kypros Sea,KYPROS SEA,kamsarmax_panamax,77100,matched,212282000.0,9675602.0,2
 SB,Kypros Bravery,KYPROS BRAVERY,kamsarmax_panamax,78000,unmatched,,,
 SB,Kypros Sky,KYPROS SKY,kamsarmax_panamax,77100,matched,212452000.0,9713935.0,224.0
 SB,Kypros Loyalty,KYPROS LOYALTY,kamsarmax_panamax,78000,unmatched,,,
-SB,Kypros Spirit,KYPROS SPIRIT,kamsarmax_panamax,78000,unmatched,,,
+SB,Kypros Spirit,KYPROS SPIRIT,kamsarmax_panamax,78000,matched,212460000.0,9717436.0,225.0
 SB,Pedhoulas Commander,PEDHOULAS COMMANDER,kamsarmax_panamax,83700,unmatched,,,
 SB,Pedhoulas Rose,PEDHOULAS ROSE,kamsarmax_panamax,82000,matched,210093000.0,9738038.0,229.0
 SB,Pedhoulas Cedrus12,PEDHOULAS CEDRUS12,kamsarmax_panamax,81800,unmatched,,,
@@ -195,7 +195,7 @@ SB,Rizokarpaso10,RIZOKARPASO10,kamsarmax_panamax,82000,unmatched,,,
 SB,Ammoxostos11,AMMOXOSTOS11,kamsarmax_panamax,82000,unmatched,,,
 SB,Kerynia,KERYNIA,kamsarmax_panamax,82000,unmatched,,,
 SB,Pedhoulas Farmer,PEDHOULAS FARMER,kamsarmax_panamax,82500,matched,210271000.0,9983528.0,229.0
-SB,Pedhoulas Fighter,PEDHOULAS FIGHTER,kamsarmax_panamax,82500,unmatched,,,
+SB,Pedhoulas Fighter,PEDHOULAS FIGHTER,kamsarmax_panamax,82500,matched,210337000.0,9983530.0,229.0
 SB,Efrossini,EFROSSINI,kamsarmax_panamax,82000,matched,212798000.0,1050727.0,229.0
 SB,Marina,MARINA,post_panamax,87000,matched,209438000.0,9309497.0,229.0
 SB,Xenia,XENIA,post_panamax,87000,unmatched,,,
@@ -239,7 +239,7 @@ SHIP,Knightship,KNIGHTSHIP,capesize,178978,unmatched,,,
 SHIP,Lordship,LORDSHIP,capesize,178838,unmatched,,,
 SHIP,Blueship,BLUESHIP,capesize,178459,matched,538011878.0,9454163.0,292.0
 SHIP,Friendship,FRIENDSHIP,capesize,176952,unmatched,,,
-SHIP,Flagship,FLAGSHIP,capesize,176387,unmatched,,,
+SHIP,Flagship,FLAGSHIP,capesize,176387,matched,538009408.0,9514224.0,117.0
 SHIP,Premiership,PREMIERSHIP,capesize,170024,unmatched,,,
 SHIP,Squireship,SQUIRESHIP,capesize,170018,matched,636017230.0,9391646.0,288.0
 PANL,m/v Bulk Endurance,MV BULK ENDURANCE,ultramax_supramax,59450,unmatched,,,
@@ -283,7 +283,7 @@ PANL,m/v Strategic Vision,MV STRATEGIC VISION,handysize,37186,unmatched,,,
 PANL,m/v Strategic Tenacity,MV STRATEGIC TENACITY,handysize,36851,unmatched,,,
 EDRY,EKATERINI,EKATERINI,kamsarmax_panamax,82006,unmatched,,,
 EDRY,XENIA,XENIA,kamsarmax_panamax,82019,unmatched,,,
-EDRY,ALEXANDROS P,ALEXANDROS P,ultramax_supramax,63127,unmatched,,,
+EDRY,ALEXANDROS P,ALEXANDROS P,ultramax_supramax,63127,matched,636017150.0,9723045.0,199.0
 EDRY,CHRISTOS K,CHRISTOS K,ultramax_supramax,63197,matched,538010803.0,9700081.0,199.0
 EDRY,YANNIS PITTAS,YANNIS PITTAS,ultramax_supramax,63243,matched,538010804.0,9698317.0,199.0
 EDRY,MARIA,MARIA,ultramax_supramax,63153,matched,538010802.0,9698329.0,202.0
@@ -375,7 +375,7 @@ FRO,Front Osen,FRONT OSEN,vlcc,299000,unmatched,,,
 FRO,Front Hawke,FRONT HAWKE,vlcc,299000,unmatched,,,
 FRO,Front Cloud,FRONT CLOUD,vlcc,299400,unmatched,,,
 FRO,Front Neiden,FRONT NEIDEN,vlcc,300200,unmatched,,,
-FRO,Front Flores,FRONT FLORES,vlcc,298600,unmatched,,,
+FRO,Front Flores,FRONT FLORES,vlcc,298600,matched,538010889.0,9732565.0,333.0
 FRO,Front Gander,FRONT GANDER,vlcc,299200,matched,538010891.0,9937098.0,328.0
 FRO,Front Eagle,FRONT EAGLE,vlcc,299600,unmatched,,,
 FRO,Front Beaver,FRONT BEAVER,vlcc,299200,matched,538010892.0,9943748.0,328.0
@@ -430,7 +430,7 @@ FRO,Front Polaris,FRONT POLARIS,aframax_lr2,110000,matched,538007463.0,9791004.0
 FRO,Front Fusion,FRONT FUSION,aframax_lr2,110000,unmatched,,,
 FRO,Front Future,FRONT FUTURE,aframax_lr2,110000,matched,538009183.0,9887815.0,244.0
 FRO,Front Favour,FRONT FAVOUR,aframax_lr2,110000,unmatched,,,
-FRO,Front Feature,FRONT FEATURE,aframax_lr2,110000,unmatched,,,
+FRO,Front Feature,FRONT FEATURE,aframax_lr2,110000,matched,538009502.0,9903970.0,250.0
 DHT,DHT Appaloosa 7,DHT APPALOOSA 7,vlcc,318918,unmatched,,,
 DHT,DHT Mustang 5,DHT MUSTANG 5,vlcc,317975,unmatched,,,
 DHT,DHT Nokota 8,DHT NOKOTA 8,vlcc,318918,unmatched,,,
@@ -603,7 +603,7 @@ STNG,STI Regina,STI REGINA,mr,49990,unmatched,,,
 STNG,STI St. Charles,STI ST CHARLES,mr,49990,matched,538005902.0,9681144.0,183.0
 STNG,STI Mayfair,STI MAYFAIR,mr,49990,matched,538005175.0,9686730.0,183.0
 STNG,STI Soho,STI SOHO,mr,49990,unmatched,,,
-STNG,STI Memphis,STI MEMPHIS,mr,49990,unmatched,,,
+STNG,STI Memphis,STI MEMPHIS,mr,49990,matched,538006010.0,9681156.0,183.0
 STNG,STI Gramercy,STI GRAMERCY,mr,49990,matched,538005178.0,9686766.0,183.0
 STNG,STI Bronx,STI BRONX,mr,49990,matched,538005418.0,9706839.0,183.0
 STNG,STI Pontiac,STI PONTIAC,mr,49990,matched,538005608.0,9704465.0,182.0
@@ -621,7 +621,7 @@ STNG,STI La Boca,STI LA BOCA,mr,49990,unmatched,,,
 STNG,STI San Telmo,STI SAN TELMO,mr,49990,matched,538007041.0,9794410.0,183.0
 STNG,STI Donald C Trauscht,STI DONALD C TRAUSCHT,mr,49990,unmatched,,,
 STNG,STI Esles II,STI ESLES II,mr,49990,unmatched,,,
-STNG,STI Jardins,STI JARDINS,mr,49990,unmatched,,,
+STNG,STI Jardins,STI JARDINS,mr,49990,matched,538007044.0,9794446.0,183.0
 STNG,STI Magic,STI MAGIC,mr,50000,matched,538010461.0,9829447.0,183.0
 STNG,STI Mystery,STI MYSTERY,mr,50000,unmatched,,,
 STNG,STI Marvel,STI MARVEL,mr,50000,unmatched,,,
@@ -872,7 +872,7 @@ HAFNI,Hafnia Panther,HAFNIA PANTHER,mr,49999,unmatched,,,
 HAFNI,Hafnia Petrel,HAFNIA PETREL,mr,49999,matched,564863000.0,9706073.0,183.0
 HAFNI,Hafnia Phoenix,HAFNIA PHOENIX,mr,49999,unmatched,,,
 HAFNI,Hafnia Puma,HAFNIA PUMA,mr,49999,matched,563621000.0,9635810.0,183.0
-HAFNI,Hafnia Raven,HAFNIA RAVEN,mr,49999,unmatched,,,
+HAFNI,Hafnia Raven,HAFNIA RAVEN,mr,49999,matched,564860000.0,9706061.0,183.0
 HAFNI,Hafnia Swift,HAFNIA SWIFT,mr,49999,matched,563881000.0,9713844.0,183.0
 HAFNI,Hafnia Tanzanite,HAFNIA TANZANITE,mr,49478,matched,538006764.0,9753703.0,183.0
 HAFNI,Hafnia Tiger,HAFNIA TIGER,mr,49999,matched,564230000.0,9635846.0,183.0
@@ -993,7 +993,7 @@ INSW,SEAWAYS MYSTERY,SEAWAYS MYSTERY,mr,49999,unmatched,,,
 INSW,SEAWAYS JEJU,SEAWAYS JEJU,mr,49999,unmatched,,,
 INSW,SEAWAYS LILY,SEAWAYS LILY,mr,49999,matched,538011485.0,9354894.0,183.0
 INSW,SEAWAYS POLARIS,SEAWAYS POLARIS,mr,49999,unmatched,,,
-INSW,SEAWAYS WHEAT,SEAWAYS WHEAT,mr,49990,unmatched,,,
+INSW,SEAWAYS WHEAT,SEAWAYS WHEAT,mr,49990,matched,538006177.0,9681168.0,183.0
 INSW,SEAWAYS WATCH HILL,SEAWAYS WATCH HILL,mr,49990,matched,538006178.0,9681170.0,183.0
 INSW,SEAWAYS WARWICK,SEAWAYS WARWICK,mr,49990,unmatched,,,
 INSW,SEAWAYS CAPE MAY,SEAWAYS CAPE MAY,mr,49990,unmatched,,,
@@ -1001,4 +1001,4 @@ INSW,SEAWAYS LOMA,SEAWAYS LOMA,mr,49990,unmatched,,,
 INSW,SEAWAYS STAMFORD,SEAWAYS STAMFORD,mr,49990,unmatched,,,
 INSW,SEAWAYS DWARKA,SEAWAYS DWARKA,mr,49990,matched,538005187.0,9697624.0,183.0
 INSW,SEAWAYS LONSDALE,SEAWAYS LONSDALE,mr,49990,matched,538005186.0,9697612.0,183.0
-INSW,SEAWAYS CASTLE HILL,SEAWAYS CASTLE HILL,mr,49990,unmatched,,,
+INSW,SEAWAYS CASTLE HILL,SEAWAYS CASTLE HILL,mr,49990,matched,538005188.0,9697636.0,183.0
