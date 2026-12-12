@@ -92,7 +92,7 @@ SBLK,Star Copenhagen,STAR COPENHAGEN,ultramax_supramax,63495,unmatched,,,
 SBLK,Star Hong Kong,STAR HONG KONG,ultramax_supramax,63472,unmatched,,,
 SBLK,Idee Fixe,IDEE FIXE,ultramax_supramax,63458,matched,636025365.0,9700677.0,200.0
 SBLK,Star Shanghai,STAR SHANGHAI,ultramax_supramax,63438,matched,636025718.0,9743588.0,199.0
-SBLK,Star Roberta,STAR ROBERTA,ultramax_supramax,63426,unmatched,,,
+SBLK,Star Roberta,STAR ROBERTA,ultramax_supramax,63426,matched,636024847.0,9700653.0,199.0
 SBLK,Laura,LAURA,ultramax_supramax,63399,unmatched,,,
 SBLK,Star Singapore,STAR SINGAPORE,ultramax_supramax,63386,unmatched,,,
 SBLK,Star Westport,STAR WESTPORT,ultramax_supramax,63344,unmatched,,,
@@ -160,7 +160,7 @@ GNK,Genco Scorpion,GENCO SCORPION,ultramax_supramax,63462,matched,538005968.0,97
 GNK,Genco Magic,GENCO MAGIC,ultramax_supramax,63443,unmatched,,,
 GNK,Genco Wasp,GENCO WASP,ultramax_supramax,63389,matched,538005900.0,9722015.0,200.0
 GNK,Genco Constellation,GENCO CONSTELLATION,ultramax_supramax,63310,matched,538009131.0,9714678.0,200.0
-GNK,Genco Mayflower,GENCO MAYFLOWER,ultramax_supramax,63304,unmatched,,,
+GNK,Genco Mayflower,GENCO MAYFLOWER,ultramax_supramax,63304,matched,538009130.0,9714680.0,200.0
 GNK,Genco Madeleine,GENCO MADELEINE,ultramax_supramax,63163,matched,538007722.0,9705976.0,200.0
 GNK,Genco Weatherly,GENCO WEATHERLY,ultramax_supramax,61556,matched,636016497.0,9689172.0,200.0
 GNK,Genco Mary,GENCO MARY,ultramax_supramax,61304,matched,538009752.0,9923205.0,200.0
@@ -172,7 +172,7 @@ GNK,Genco Bourgogne,GENCO BOURGOGNE,ultramax_supramax,58018,matched,538002572.0,
 GNK,Genco Languedoc,GENCO LANGUEDOC,ultramax_supramax,58018,matched,538002743.0,9490686.0,190.0
 GNK,Genco Pyrenees,GENCO PYRENEES,ultramax_supramax,58018,matched,538003015.0,9511832.0,190.0
 GNK,Genco Rhone,GENCO RHONE,ultramax_supramax,58018,unmatched,,,
-GNK,Genco Ardennes,GENCO ARDENNES,ultramax_supramax,58014,unmatched,,,
+GNK,Genco Ardennes,GENCO ARDENNES,ultramax_supramax,58014,matched,538002544.0,9490636.0,190.0
 GNK,Genco Brittany,GENCO BRITTANY,ultramax_supramax,58014,matched,538002668.0,9490698.0,189.0
 GNK,Genco Aquitaine,GENCO AQUITAINE,ultramax_supramax,57981,matched,538002316.0,9490624.0,190.0
 GNK,Genco Predator,GENCO PREDATOR,ultramax_supramax,55407,unmatched,,,
@@ -207,7 +207,7 @@ SB,Agios Spyridonas,AGIOS SPYRIDONAS,post_panamax,92000,unmatched,,,
 SB,Venus Heritage,VENUS HERITAGE,post_panamax,95800,unmatched,,,
 SB,Venus History,VENUS HISTORY,post_panamax,95800,unmatched,,,
 SB,Venus Horizon,VENUS HORIZON,post_panamax,95800,unmatched,,,
-SB,Venus Harmony,VENUS HARMONY,post_panamax,95700,unmatched,,,
+SB,Venus Harmony,VENUS HARMONY,post_panamax,95700,matched,210322000.0,9667332.0,235.0
 SB,Troodos Sun 14,TROODOS SUN 14,post_panamax,85000,unmatched,,,
 SB,Troodos Air,TROODOS AIR,post_panamax,85000,unmatched,,,
 SB,Troodos Oak,TROODOS OAK,post_panamax,85000,matched,209877000.0,9875135.0,228.0
@@ -556,7 +556,7 @@ TEN,Chios DF,CHIOS DF,aframax_lr2,114580,unmatched,,,
 TEN,Ithaki DF,ITHAKI DF,aframax_lr2,114598,matched,241875000.0,9953494.0,250.0
 TEN,DF Montmartre,DF MONTMARTRE,aframax_lr2,109999,matched,636021310.0,9941714.0,250.0
 TEN,DF Mystras,DF MYSTRAS,aframax_lr2,109999,matched,636021311.0,9941702.0,250.0
-TEN,Sunray,SUNRAY,lr1_panamax,74039,unmatched,,,
+TEN,Sunray,SUNRAY,lr1_panamax,74039,matched,636017480.0,9761944.0,228.0
 TEN,Sunrise,SUNRISE,lr1_panamax,74043,matched,636017481.0,9761956.0,228.0
 TEN,World Harmony,WORLD HARMONY,lr1_panamax,74200,unmatched,,,
 TEN,Chantal,CHANTAL,lr1_panamax,74329,unmatched,,,
@@ -697,7 +697,7 @@ ASC,Ardmore Chinook,ARDMORE CHINOOK,handy_tanker,25217,matched,538005867.0,97078
 ASC,Ardmore Chippewa,ARDMORE CHIPPEWA,handy_tanker,25217,unmatched,,,
 TRMD,TORM GABRIELLA,TORM GABRIELLA,aframax_lr2,119456,matched,563216400.0,9428994.0,250.0
 TRMD,TORM GANGA,TORM GANGA,aframax_lr2,119456,matched,563215900.0,9461831.0,250.0
-TRMD,TORM GAURI,TORM GAURI,aframax_lr2,119456,unmatched,,,
+TRMD,TORM GAURI,TORM GAURI,aframax_lr2,119456,matched,219760000.0,9428970.0,250.0
 TRMD,TORM GEMMA,TORM GEMMA,aframax_lr2,119456,matched,563216700.0,9531636.0,250.0
 TRMD,TORM GENESIS,TORM GENESIS,aframax_lr2,119456,unmatched,,,
 TRMD,TORM GITTE,TORM GITTE,aframax_lr2,119456,matched,563216300.0,9426312.0,250.0
@@ -924,7 +924,7 @@ DSX,LEONIDAS P. C.,LEONIDAS P C,kamsarmax_panamax,82165,unmatched,,,
 DSX,AMPHITRITE,AMPHITRITE,post_panamax,98697,matched,538004784.0,9599157.0,240.0
 DSX,POLYMNIA,POLYMNIA,post_panamax,98704,matched,538004898.0,9598660.0,239.0
 DSX,ELECTRA,ELECTRA,post_panamax,87150,unmatched,,,
-DSX,PHAIDRA,PHAIDRA,post_panamax,87146,unmatched,,,
+DSX,PHAIDRA,PHAIDRA,post_panamax,87146,matched,538007491.0,9661211.0,229.0
 DSX,SEMIRIO,SEMIRIO,capesize,174261,unmatched,,,
 DSX,NEW YORK,NEW YORK,capesize,177773,unmatched,,,
 DSX,SEATTLE,SEATTLE,capesize,179362,unmatched,,,
