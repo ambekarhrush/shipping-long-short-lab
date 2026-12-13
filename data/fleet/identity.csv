@@ -105,7 +105,7 @@ SBLK,Star Mystic,STAR MYSTIC,ultramax_supramax,63301,matched,636024380.0,9575204
 SBLK,Star Rowayton,STAR ROWAYTON,ultramax_supramax,63301,matched,636025076.0,9575216.0,199.0
 SBLK,Star Southport,STAR SOUTHPORT,ultramax_supramax,63301,matched,636025034.0,9575228.0,199.0
 SBLK,Kaley,KALEY,ultramax_supramax,63283,unmatched,,,
-SBLK,Star Stockholm,STAR STOCKHOLM,ultramax_supramax,63275,unmatched,,,
+SBLK,Star Stockholm,STAR STOCKHOLM,ultramax_supramax,63275,matched,636025035.0,9704855.0,200.0
 SBLK,Kennadi,KENNADI,ultramax_supramax,63262,matched,636024962.0,9703576.0,200.0
 SBLK,Mackenzie,MACKENZIE,ultramax_supramax,63226,matched,255915687.0,9973688.0,255.0
 SBLK,Star New London,STAR NEW LONDON,ultramax_supramax,63140,unmatched,,,
@@ -542,7 +542,7 @@ TEN,Thomas Zafiras,THOMAS ZAFIRAS,aframax_lr2,113691,matched,241456000.0,9724087
 TEN,Leontios H,LEONTIOS H,aframax_lr2,113611,matched,241454000.0,9724336.0,250.0
 TEN,Parthenon TS,PARTHENON TS,aframax_lr2,113554,matched,249948000.0,9724348.0,250.0
 TEN,Sapporo Princess,SAPPORO PRINCESS,aframax_lr2,105354,matched,636017817.0,9439199.0,228.0
-TEN,Uraga Princess,URAGA PRINCESS,aframax_lr2,105344,unmatched,,,
+TEN,Uraga Princess,URAGA PRINCESS,aframax_lr2,105344,matched,210241000.0,9439204.0,229.0
 TEN,Asahi Princess,ASAHI PRINCESS,aframax_lr2,105372,matched,240944000.0,9411197.0,229.0
 TEN,Maria Princess,MARIA PRINCESS,aframax_lr2,105346,unmatched,,,
 TEN,Sakura Princess,SAKURA PRINCESS,aframax_lr2,105365,matched,636015526.0,9358541.0,228.0
