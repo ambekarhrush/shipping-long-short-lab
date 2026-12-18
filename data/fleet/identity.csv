@@ -227,7 +227,7 @@ SHIP,Titanship,TITANSHIP,newcastlemax,207855,unmatched,,,
 SHIP,Meiship,MEISHIP,newcastlemax,207851,matched,538011425.0,9667411.0,299.0
 SHIP,Patriotship,PATRIOTSHIP,capesize,181709,unmatched,,,
 SHIP,Worldship,WORLDSHIP,capesize,181415,unmatched,,,
-SHIP,Paroship,PAROSHIP,capesize,181415,unmatched,,,
+SHIP,Paroship,PAROSHIP,capesize,181415,matched,636022566.0,9614880.0,292.0
 SHIP,Kaizenship,KAIZENSHIP,capesize,181396,unmatched,,,
 SHIP,Iconship,ICONSHIP,capesize,181392,unmatched,,,
 SHIP,Hellasship,HELLASSHIP,capesize,181325,unmatched,,,
@@ -395,9 +395,9 @@ FRO,Front Vefsna,FRONT VEFSNA,vlcc,297400,unmatched,,,
 FRO,Front Ull,FRONT ULL,suezmax,157000,unmatched,,,
 FRO,Front Idun,FRONT IDUN,suezmax,157000,unmatched,,,
 FRO,Front Crown,FRONT CROWN,suezmax,157000,matched,538007001.0,9759757.0,276.0
-FRO,Front Challenger,FRONT CHALLENGER,suezmax,157000,unmatched,,,
+FRO,Front Challenger,FRONT CHALLENGER,suezmax,157000,matched,538007002.0,9759745.0,276.0
 FRO,Front Classic,FRONT CLASSIC,suezmax,157000,matched,538007184.0,9759769.0,276.0
-FRO,Front Clipper,FRONT CLIPPER,suezmax,157000,unmatched,,,
+FRO,Front Clipper,FRONT CLIPPER,suezmax,157000,matched,538007255.0,9759771.0,276.0
 FRO,Front Crystal,FRONT CRYSTAL,suezmax,157000,unmatched,,,
 FRO,Front Coral,FRONT CORAL,suezmax,158000,unmatched,,,
 FRO,Front Cosmos,FRONT COSMOS,suezmax,158000,matched,538007397.0,9769817.0,276.0
@@ -520,7 +520,7 @@ TEN,Dimitris P,DIMITRIS P,suezmax,157740,unmatched,,,
 TEN,Arctic,ARCTIC,suezmax,163216,matched,636014506.0,9315173.0,274.0
 TEN,Antarctic,ANTARCTIC,suezmax,163216,matched,636015560.0,9315185.0,274.0
 TEN,Archangel,ARCHANGEL,suezmax,163216,unmatched,,,
-TEN,Alaska,ALASKA,suezmax,163250,matched,244810632.0,0.0,110.0
+TEN,Alaska,ALASKA,suezmax,163250,unmatched,,,
 TEN,Popi Sazaklis,POPI SAZAKLIS,suezmax,156900,unmatched,,,
 TEN,Dr Irene Tsakos,DR IRENE TSAKOS,suezmax,156833,unmatched,,,
 TEN,Silia T.,SILIA T,suezmax,156833,matched,241965000.0,9995753.0,270.0
@@ -559,7 +559,7 @@ TEN,DF Mystras,DF MYSTRAS,aframax_lr2,109999,matched,636021311.0,9941702.0,250.0
 TEN,Sunray,SUNRAY,lr1_panamax,74039,matched,636017480.0,9761944.0,228.0
 TEN,Sunrise,SUNRISE,lr1_panamax,74043,matched,636017481.0,9761956.0,228.0
 TEN,World Harmony,WORLD HARMONY,lr1_panamax,74200,unmatched,,,
-TEN,Chantal,CHANTAL,lr1_panamax,74329,unmatched,,,
+TEN,Chantal,CHANTAL,lr1_panamax,74329,matched,636014805.0,9382982.0,228.0
 TEN,Selini,SELINI,lr1_panamax,74296,matched,636014121.0,9382956.0,228.0
 TEN,Salamina,SALAMINA,lr1_panamax,74251,matched,636014128.0,9382968.0,228.0
 TEN,Selecao,SELECAO,lr1_panamax,74296,matched,636013614.0,9388297.0,228.0
@@ -759,7 +759,7 @@ TRMD,TORM PHILIPPINES,TORM PHILIPPINES,mr,49999,matched,219028049.0,9440136.0,18
 TRMD,TORM SINGAPORE,TORM SINGAPORE,mr,51737,unmatched,,,
 TRMD,TORM SOLUTION,TORM SOLUTION,mr,49999,matched,219214000.0,9836050.0,183.0
 TRMD,TORM SOVEREIGN,TORM SOVEREIGN,mr,49999,matched,563034100.0,9797723.0,183.0
-TRMD,TORM SPLENDID,TORM SPLENDID,mr,49999,unmatched,,,
+TRMD,TORM SPLENDID,TORM SPLENDID,mr,49999,matched,219303000.0,9854791.0,183.0
 TRMD,TORM STELLAR,TORM STELLAR,mr,49999,matched,219357000.0,9854806.0,183.0
 TRMD,TORM STRENGTH,TORM STRENGTH,mr,49999,unmatched,,,
 TRMD,TORM STRONG,TORM STRONG,mr,49999,matched,219265000.0,9836062.0,183.0
@@ -884,7 +884,7 @@ HAFNI,Hafnia Violette,HAFNIA VIOLETTE,mr,49126,matched,538005991.0,9690626.0,183
 HAFNI,Hafnia Viridian,HAFNIA VIRIDIAN,mr,49126,unmatched,,,
 HAFNI,Hokkaido,HOKKAIDO,mr,49804,unmatched,,,
 HAFNI,Orient Challenge,ORIENT CHALLENGE,mr,49972,matched,563022700.0,9793375.0,183.0
-HAFNI,Orient Innovation,ORIENT INNOVATION,mr,49997,unmatched,,,
+HAFNI,Orient Innovation,ORIENT INNOVATION,mr,49997,matched,563022800.0,9793387.0,183.0
 HAFNI,PS Stars,PS STARS,mr,49999,unmatched,,,
 HAFNI,Yellow Stars,YELLOW STARS,mr,49999,matched,538009099.0,9913626.0,183.0
 OET,Milos,MILOS,suezmax,157525,matched,241468000.0,9746619.0,277.0
