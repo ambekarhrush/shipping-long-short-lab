@@ -65,7 +65,7 @@ SBLK,Star Calypso,STAR CALYPSO,kamsarmax_panamax,81918,unmatched,,,
 SBLK,Star Suzanna,STAR SUZANNA,kamsarmax_panamax,81711,unmatched,,,
 SBLK,Star Charis,STAR CHARIS,kamsarmax_panamax,81711,unmatched,,,
 SBLK,Mercurial Virgo,MERCURIAL VIRGO,kamsarmax_panamax,81545,matched,538005453.0,9651553.0,230.0
-SBLK,Stardust,STARDUST,kamsarmax_panamax,81502,unmatched,,,
+SBLK,Stardust,STARDUST,kamsarmax_panamax,81502,matched,538007443.0,9597757.0,229.0
 SBLK,Star Sky,STAR SKY,kamsarmax_panamax,81466,matched,636024128.0,9399105.0,225.0
 SBLK,Star Lambada,STAR LAMBADA,kamsarmax_panamax,81272,matched,636017386.0,9719551.0,229.0
 SBLK,Star Carioca,STAR CARIOCA,kamsarmax_panamax,81262,matched,538006268.0,9719549.0,229.0
@@ -235,7 +235,7 @@ SHIP,Honorship,HONORSHIP,capesize,180242,matched,538010071.0,9489845.0,289.0
 SHIP,Fellowship,FELLOWSHIP,capesize,179701,unmatched,,,
 SHIP,Championship,CHAMPIONSHIP,capesize,179238,unmatched,,,
 SHIP,Partnership,PARTNERSHIP,capesize,179213,matched,538007497.0,9597848.0,292.0
-SHIP,Knightship,KNIGHTSHIP,capesize,178978,unmatched,,,
+SHIP,Knightship,KNIGHTSHIP,capesize,178978,matched,636017746.0,9507893.0,292.0
 SHIP,Lordship,LORDSHIP,capesize,178838,unmatched,,,
 SHIP,Blueship,BLUESHIP,capesize,178459,matched,538011878.0,9454163.0,292.0
 SHIP,Friendship,FRIENDSHIP,capesize,176952,unmatched,,,
@@ -793,7 +793,7 @@ HAFNI,Hafnia Galatea,HAFNIA GALATEA,aframax_lr2,109990,matched,563068500.0,97969
 HAFNI,Hafnia Languedoc,HAFNIA LANGUEDOC,aframax_lr2,109999,matched,563175500.0,9941685.0,250.0
 HAFNI,Hafnia Larissa,HAFNIA LARISSA,aframax_lr2,109990,matched,563068600.0,9800300.0,250.0
 HAFNI,Hafnia Larvik,HAFNIA LARVIK,aframax_lr2,109999,unmatched,,,
-HAFNI,Hafnia Lillesand,HAFNIA LILLESAND,aframax_lr2,109999,unmatched,,,
+HAFNI,Hafnia Lillesand,HAFNIA LILLESAND,aframax_lr2,109999,matched,563175300.0,9946477.0,250.0
 HAFNI,Hafnia Loire,HAFNIA LOIRE,aframax_lr2,109999,unmatched,,,
 HAFNI,Hafnia Neso,HAFNIA NESO,aframax_lr2,109990,matched,563068700.0,9800312.0,250.0
 HAFNI,Hafnia Thalassa,HAFNIA THALASSA,aframax_lr2,109990,unmatched,,,
@@ -821,7 +821,7 @@ HAFNI,Hafnia Prestige,HAFNIA PRESTIGE,lr1_panamax,74996,unmatched,,,
 HAFNI,Hafnia Pride,HAFNIA PRIDE,lr1_panamax,74997,matched,563154300.0,9737747.0,220.0
 HAFNI,Hafnia Providence,HAFNIA PROVIDENCE,lr1_panamax,74996,unmatched,,,
 HAFNI,Hafnia Seine,HAFNIA SEINE,lr1_panamax,74998,unmatched,,,
-HAFNI,Hafnia Shanghai,HAFNIA SHANGHAI,lr1_panamax,74999,unmatched,,,
+HAFNI,Hafnia Shanghai,HAFNIA SHANGHAI,lr1_panamax,74999,matched,563343200.0,9830290.0,228.0
 HAFNI,Hafnia Shenzhen,HAFNIA SHENZHEN,lr1_panamax,74999,unmatched,,,
 HAFNI,Hafnia Shinano,HAFNIA SHINANO,lr1_panamax,74998,unmatched,,,
 HAFNI,Hafnia Tagus,HAFNIA TAGUS,lr1_panamax,74151,unmatched,,,
