@@ -324,7 +324,7 @@ CMDB,DAMON (ii),DAMON,ultramax_supramax,63301,unmatched,,,
 CMDB,ARYA (ii),ARYA,ultramax_supramax,61424,matched,636023373.0,9667435.0,200.0
 CMDB,ALWINE (ii),ALWINE,ultramax_supramax,61090,unmatched,,,
 CMDB,KOUSHUN (tbr. ASTROS) (iii),KOUSHUN,ultramax_supramax,60297,unmatched,,,
-CMDB,ATHENA (ii),ATHENA,ultramax_supramax,58018,unmatched,,,
+CMDB,ATHENA (ii),ATHENA,ultramax_supramax,58018,matched,257036260.0,0.0,15.0
 CMDB,ERACLE (ii),ERACLE,ultramax_supramax,58018,unmatched,,,
 CMDB,NORMA,NORMA,ultramax_supramax,58018,matched,636021631.0,9490739.0,189.0
 CMDB,URUGUAY (ii),URUGUAY,ultramax_supramax,57937,unmatched,,,
@@ -533,7 +533,7 @@ TEN,Paris 24,PARIS 24,suezmax,154350,matched,256880000.0,9988176.0,279.0
 TEN,Caribbean Voyager,CARIBBEAN VOYAGER,aframax_lr2,115000,matched,311000864.0,9857860.0,250.0
 TEN,Mediterranean Voyager,MEDITERRANEAN VOYAGER,aframax_lr2,115000,unmatched,,,
 TEN,Bergen TS,BERGEN TS,aframax_lr2,112108,matched,248024000.0,9737400.0,250.0
-TEN,Stavanger TS,STAVANGER TS,aframax_lr2,113004,unmatched,,,
+TEN,Stavanger TS,STAVANGER TS,aframax_lr2,113004,matched,248022000.0,9737395.0,250.0
 TEN,Oslo TS,OSLO TS,aframax_lr2,112949,matched,248006000.0,9737383.0,250.0
 TEN,Marathon TS,MARATHON TS,aframax_lr2,113651,matched,249987000.0,9737371.0,250.0
 TEN,Sola TS,SOLA TS,aframax_lr2,112939,matched,248020000.0,9724350.0,250.0
