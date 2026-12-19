@@ -88,7 +88,7 @@ SBLK,Star Dublin,STAR DUBLIN,ultramax_supramax,63550,matched,636025363.0,9699323
 SBLK,Star Santos,STAR SANTOS,ultramax_supramax,63536,matched,636025666.0,9699347.0,200.0
 SBLK,Star Antwerp,STAR ANTWERP,ultramax_supramax,63530,matched,636025036.0,9699036.0,199.0
 SBLK,Star Sydney,STAR SYDNEY,ultramax_supramax,63523,matched,636024288.0,9699373.0,200.0
-SBLK,Star Copenhagen,STAR COPENHAGEN,ultramax_supramax,63495,unmatched,,,
+SBLK,Star Copenhagen,STAR COPENHAGEN,ultramax_supramax,63495,matched,636024335.0,9699359.0,199.0
 SBLK,Star Hong Kong,STAR HONG KONG,ultramax_supramax,63472,unmatched,,,
 SBLK,Idee Fixe,IDEE FIXE,ultramax_supramax,63458,matched,636025365.0,9700677.0,200.0
 SBLK,Star Shanghai,STAR SHANGHAI,ultramax_supramax,63438,matched,636025718.0,9743588.0,199.0
@@ -148,7 +148,7 @@ GNK,Genco Tiger,GENCO TIGER,capesize,179185,unmatched,,,
 GNK,Genco Lion,GENCO LION,capesize,179185,matched,538005330.0,9593464.0,292.0
 GNK,Genco London,GENCO LONDON,capesize,177833,matched,636021967.0,9430038.0,292.0
 GNK,Genco Wolf,GENCO WOLF,capesize,177752,unmatched,,,
-GNK,Genco Titus,GENCO TITUS,capesize,177729,unmatched,,,
+GNK,Genco Titus,GENCO TITUS,capesize,177729,matched,538009964.0,9410959.0,292.0
 GNK,Genco Bear,GENCO BEAR,capesize,177717,unmatched,,,
 GNK,Genco Tiberius,GENCO TIBERIUS,capesize,175874,unmatched,,,
 GNK,Genco Freedom,GENCO FREEDOM,ultramax_supramax,63667,matched,538006041.0,9742651.0,200.0
@@ -172,7 +172,7 @@ GNK,Genco Bourgogne,GENCO BOURGOGNE,ultramax_supramax,58018,matched,538002572.0,
 GNK,Genco Languedoc,GENCO LANGUEDOC,ultramax_supramax,58018,matched,538002743.0,9490686.0,190.0
 GNK,Genco Pyrenees,GENCO PYRENEES,ultramax_supramax,58018,matched,538003015.0,9511832.0,190.0
 GNK,Genco Rhone,GENCO RHONE,ultramax_supramax,58018,unmatched,,,
-GNK,Genco Ardennes,GENCO ARDENNES,ultramax_supramax,58014,matched,538002544.0,9490636.0,190.0
+GNK,Genco Ardennes,GENCO ARDENNES,ultramax_supramax,58014,matched,538002544.0,0.0,189.0
 GNK,Genco Brittany,GENCO BRITTANY,ultramax_supramax,58014,matched,538002668.0,9490698.0,189.0
 GNK,Genco Aquitaine,GENCO AQUITAINE,ultramax_supramax,57981,matched,538002316.0,9490624.0,190.0
 GNK,Genco Predator,GENCO PREDATOR,ultramax_supramax,55407,unmatched,,,
@@ -298,7 +298,7 @@ CTRM,Magic Thunder,MAGIC THUNDER,kamsarmax_panamax,83375,matched,538009377.0,944
 CTRM,Magic Perseus,MAGIC PERSEUS,kamsarmax_panamax,82158,matched,538009448.0,9582477.0,227.0
 CTRM,Magic Starlight,MAGIC STARLIGHT,kamsarmax_panamax,81048,matched,538009447.0,9687710.0,229.0
 CTRM,Magic Mars,MAGIC MARS,kamsarmax_panamax,76822,matched,538009627.0,9691400.0,223.0
-CTRM,Magic P,MAGIC P,kamsarmax_panamax,76453,unmatched,,,
+CTRM,Magic P,MAGIC P,kamsarmax_panamax,76453,matched,538007351.0,9288447.0,225.0
 CTRM,Magic Pluto,MAGIC PLUTO,kamsarmax_panamax,74940,unmatched,,,
 CTRM,Magic Ariel,MAGIC ARIEL,kamsarmax_panamax,81845,matched,538011341.0,9855599.0,229.0
 CTRM,Magic Celeste,MAGIC CELESTE,ultramax_supramax,63310,unmatched,,,
@@ -419,7 +419,7 @@ FRO,Front Lynx,FRONT LYNX,aframax_lr2,110000,unmatched,,,
 FRO,Front Cougar,FRONT COUGAR,aframax_lr2,110000,matched,538006608.0,9686649.0,250.0
 FRO,Front Leopard,FRONT LEOPARD,aframax_lr2,110000,unmatched,,,
 FRO,Front Jaguar,FRONT JAGUAR,aframax_lr2,110000,matched,538006772.0,9703332.0,252.0
-FRO,Front Altair,FRONT ALTAIR,aframax_lr2,110000,unmatched,,,
+FRO,Front Altair,FRONT ALTAIR,aframax_lr2,110000,matched,538007007.0,9745902.0,251.0
 FRO,Front Antares,FRONT ANTARES,aframax_lr2,110000,matched,538007133.0,9745926.0,251.0
 FRO,Front Vega,FRONT VEGA,aframax_lr2,110000,matched,538007216.0,9767338.0,252.0
 FRO,Front Sirius,FRONT SIRIUS,aframax_lr2,110000,matched,538007337.0,9767340.0,252.0
@@ -632,7 +632,7 @@ STNG,STI Mythic,STI MYTHIC,mr,50000,matched,538010465.0,9833553.0,183.0
 STNG,STI Marshall,STI MARSHALL,mr,50000,unmatched,,,
 STNG,STI Modest,STI MODEST,mr,50000,matched,538010468.0,9833577.0,183.0
 STNG,STI Maverick,STI MAVERICK,mr,50000,matched,538010470.0,9833589.0,183.0
-STNG,STI Miracle,STI MIRACLE,mr,50000,unmatched,,,
+STNG,STI Miracle,STI MIRACLE,mr,50000,matched,538010460.0,9833591.0,183.0
 STNG,STI Mighty,STI MIGHTY,mr,50000,matched,538010459.0,9854739.0,183.0
 STNG,STI Maximus,STI MAXIMUS,mr,50000,unmatched,,,
 STNG,STI Elysees,STI ELYSEES,aframax_lr2,109999,matched,538005384.0,9688829.0,256.0
