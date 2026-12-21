@@ -423,7 +423,7 @@ FRO,Front Altair,FRONT ALTAIR,aframax_lr2,110000,matched,538007007.0,9745902.0,2
 FRO,Front Antares,FRONT ANTARES,aframax_lr2,110000,matched,538007133.0,9745926.0,251.0
 FRO,Front Vega,FRONT VEGA,aframax_lr2,110000,matched,538007216.0,9767338.0,252.0
 FRO,Front Sirius,FRONT SIRIUS,aframax_lr2,110000,matched,538007337.0,9767340.0,252.0
-FRO,Front Castor,FRONT CASTOR,aframax_lr2,110000,unmatched,,,
+FRO,Front Castor,FRONT CASTOR,aframax_lr2,110000,matched,538007390.0,9780251.0,251.0
 FRO,Front Pollux,FRONT POLLUX,aframax_lr2,110000,unmatched,,,
 FRO,Front Capella,FRONT CAPELLA,aframax_lr2,110000,matched,538007462.0,9790995.0,252.0
 FRO,Front Polaris,FRONT POLARIS,aframax_lr2,110000,matched,538007463.0,9791004.0,251.0
@@ -829,7 +829,7 @@ HAFNI,Hafnia Yangtze,HAFNIA YANGTZE,lr1_panamax,74996,unmatched,,,
 HAFNI,Hafnia Yarra,HAFNIA YARRA,lr1_panamax,74189,matched,563016300.0,9766229.0,228.0
 HAFNI,Hafnia Zambesi,HAFNIA ZAMBESI,lr1_panamax,74995,unmatched,,,
 HAFNI,Karimata,KARIMATA,lr1_panamax,79885,matched,354658000.0,9806158.0,218.0
-HAFNI,Sunda,SUNDA,lr1_panamax,79902,unmatched,,,
+HAFNI,Sunda,SUNDA,lr1_panamax,79902,matched,538012477.0,9725639.0,184.0
 HAFNI,Basset,BASSET,mr,49875,matched,563090700.0,9858060.0,183.0
 HAFNI,Beagle,BEAGLE,mr,49850,matched,352802000.0,9814181.0,183.0
 HAFNI,Boxer,BOXER,mr,49852,unmatched,,,
