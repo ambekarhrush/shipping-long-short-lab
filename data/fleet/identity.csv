@@ -104,7 +104,7 @@ SBLK,Star Madison,STAR MADISON,ultramax_supramax,63301,matched,636025396.0,95752
 SBLK,Star Mystic,STAR MYSTIC,ultramax_supramax,63301,matched,636024380.0,9575204.0,199.0
 SBLK,Star Rowayton,STAR ROWAYTON,ultramax_supramax,63301,matched,636025076.0,9575216.0,199.0
 SBLK,Star Southport,STAR SOUTHPORT,ultramax_supramax,63301,matched,636025034.0,9575228.0,199.0
-SBLK,Kaley,KALEY,ultramax_supramax,63283,unmatched,,,
+SBLK,Kaley,KALEY,ultramax_supramax,63283,matched,636025255.0,9700689.0,199.0
 SBLK,Star Stockholm,STAR STOCKHOLM,ultramax_supramax,63275,matched,636025035.0,9704855.0,200.0
 SBLK,Kennadi,KENNADI,ultramax_supramax,63262,matched,636024962.0,9703576.0,200.0
 SBLK,Mackenzie,MACKENZIE,ultramax_supramax,63226,matched,255915687.0,9973688.0,255.0
@@ -330,7 +330,7 @@ CMDB,NORMA,NORMA,ultramax_supramax,58018,matched,636021631.0,9490739.0,189.0
 CMDB,URUGUAY (ii),URUGUAY,ultramax_supramax,57937,unmatched,,,
 CMDB,CURACAO (ii),CURACAO,ultramax_supramax,57937,matched,636019657.0,9426142.0,190.0
 CMDB,SERENA,SERENA,ultramax_supramax,57266,matched,205489490.0,0.0,85.0
-CMDB,LIBRA (ii),LIBRA,ultramax_supramax,56701,unmatched,,,
+CMDB,LIBRA (ii),LIBRA,ultramax_supramax,56701,matched,244750019.0,0.0,215.0
 CMDB,BERMONDI,BERMONDI,ultramax_supramax,55469,unmatched,,,
 CMDB,SHANDONG MIGHTINESS,SHANDONG MIGHTINESS,newcastlemax,210896,unmatched,,,
 CMDB,SHANDONG MISSION (i),SHANDONG MISSION,newcastlemax,210800,unmatched,,,
@@ -417,7 +417,7 @@ FRO,Front Ocelot,FRONT OCELOT,aframax_lr2,110000,unmatched,,,
 FRO,Front Cheetah,FRONT CHEETAH,aframax_lr2,110000,unmatched,,,
 FRO,Front Lynx,FRONT LYNX,aframax_lr2,110000,unmatched,,,
 FRO,Front Cougar,FRONT COUGAR,aframax_lr2,110000,matched,538006608.0,9686649.0,250.0
-FRO,Front Leopard,FRONT LEOPARD,aframax_lr2,110000,unmatched,,,
+FRO,Front Leopard,FRONT LEOPARD,aframax_lr2,110000,matched,538006771.0,9703320.0,252.0
 FRO,Front Jaguar,FRONT JAGUAR,aframax_lr2,110000,matched,538006772.0,9703332.0,252.0
 FRO,Front Altair,FRONT ALTAIR,aframax_lr2,110000,matched,538007007.0,9745902.0,251.0
 FRO,Front Antares,FRONT ANTARES,aframax_lr2,110000,matched,538007133.0,9745926.0,251.0
