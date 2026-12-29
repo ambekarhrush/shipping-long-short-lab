@@ -424,7 +424,7 @@ FRO,Front Antares,FRONT ANTARES,aframax_lr2,110000,matched,538007133.0,9745926.0
 FRO,Front Vega,FRONT VEGA,aframax_lr2,110000,matched,538007216.0,9767338.0,252.0
 FRO,Front Sirius,FRONT SIRIUS,aframax_lr2,110000,matched,538007337.0,9767340.0,252.0
 FRO,Front Castor,FRONT CASTOR,aframax_lr2,110000,matched,538007390.0,9780251.0,251.0
-FRO,Front Pollux,FRONT POLLUX,aframax_lr2,110000,unmatched,,,
+FRO,Front Pollux,FRONT POLLUX,aframax_lr2,110000,matched,538007461.0,9780263.0,252.0
 FRO,Front Capella,FRONT CAPELLA,aframax_lr2,110000,matched,538007462.0,9790995.0,252.0
 FRO,Front Polaris,FRONT POLARIS,aframax_lr2,110000,matched,538007463.0,9791004.0,251.0
 FRO,Front Fusion,FRONT FUSION,aframax_lr2,110000,unmatched,,,
