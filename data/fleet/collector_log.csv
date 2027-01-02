@@ -262,3 +262,4 @@ utc,status,detail
 2027-01-01T02:50Z,error,gaierror: [Errno -5] No address associated with hostname
 2027-01-01T11:23Z,error,gaierror: [Errno -5] No address associated with hostname
 2027-01-01T19:59Z,error,gaierror: [Errno -5] No address associated with hostname
+2027-01-02T01:16Z,error,gaierror: [Errno -5] No address associated with hostname
